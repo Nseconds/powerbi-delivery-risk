@@ -2,6 +2,8 @@
 
 **Question:** when an online order arrives later than promised, what does it cost, where does the delay happen, and can we see it coming *before* the parcel ships?
 
+> **Status:** data pipeline, star schema, DAX measures, ML late-risk model and page designs are done. The Power BI report file (`.pbix`) is being built from them; the images below are Python previews of those pages.
+
 Data: 98,666 real orders from **Olist**, a Brazilian marketplace (2016–2018, public dataset, CC BY-NC-SA 4.0).
 Stack: Python (pandas, scikit-learn) for ETL and ML → star schema → **Power BI** (DAX, 4 report pages).
 
@@ -60,3 +62,6 @@ dim_state ─┼─ fact_orders ─┼─ dim_seller
 
 ## Credits
 Dataset: Olist, "Brazilian E-Commerce Public Dataset" (Kaggle, CC BY-NC-SA 4.0). Non-commercial portfolio use.
+
+## License
+Code: MIT, see [LICENSE](LICENSE). Data keeps its original licence (see above).
